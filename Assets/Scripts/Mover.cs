@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Mover : MonoBehaviour
 {    
-    float of;
+    
     [SerializeField] float moveSpeed = 10f;
         void Start()
     {
